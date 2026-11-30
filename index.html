@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Protein Hub — Fuel &amp; Treats | Protein Shakes, Energy Teas &amp; Treats Delivered in Reno &amp; Sparks</title>
+  <meta name="description" content="The Protein Hub — all flavor, no guilt. High-protein shakes, mega energy teas, protein coffee, protein donuts, bowls & immunity shots delivered in Reno & Sparks, NV. Order online!" />
+  <meta name="theme-color" content="#E8337A" />
+  <meta property="og:title" content="The Protein Hub — Fuel & Treats" />
+  <meta property="og:description" content="Protein shakes, mega energy teas, protein coffee & treats — delivered in Reno & Sparks." />
+  <meta property="og:image" content="assets/img/logo.webp" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Dancing+Script:wght@600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+<!-- ===== ANNOUNCEMENT BAR ===== -->
+<div class="topbar">
+  <div class="topbar__track">
+    <span>🎄 December Specials are here — Eggnog, The Grinch &amp; Winter Wonderland</span>
+    <span>🚚 Delivery only · Reno &amp; Sparks</span>
+    <span>📣 Share your order &amp; tag us — $2 off your next order!</span>
+    <span>💪 NEW Immunity Shots — $5.50</span>
+    <span>🎄 December Specials are here — Eggnog, The Grinch &amp; Winter Wonderland</span>
+    <span>🚚 Delivery only · Reno &amp; Sparks</span>
+    <span>📣 Share your order &amp; tag us — $2 off your next order!</span>
+    <span>💪 NEW Immunity Shots — $5.50</span>
+  </div>
+</div>
+
+<!-- ===== NAV ===== -->
+<header class="nav" id="top">
+  <a href="#top" class="brand" aria-label="The Protein Hub home">
+    <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#mark"/></svg>
+    <span class="brand__text"><em>The</em> Protein Hub<small>Fuel &amp; Treats</small></span>
+  </a>
+  <nav class="nav__links" id="navLinks">
+    <a href="#specials">Specials</a>
+    <a href="#menu">Menu</a>
+    <a href="#builder">Build Yours</a>
+    <a href="#reels">Kitchen</a>
+    <a href="#how">How it works</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="nav__right">
+    <span class="status" id="statusPill"><i></i><b>Checking hours…</b></span>
+    <button class="cart-btn" id="cartOpen" aria-label="Open order">
+      <svg viewBox="0 0 24 24"><path d="M6 6h15l-1.5 9h-12L6 6zm0 0L5 3H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="20" r="1.6" fill="currentColor"/><circle cx="18" cy="20" r="1.6" fill="currentColor"/></svg>
+      <span>Order</span><em id="cartCount">0</em>
+    </button>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="hero__blob hero__blob--1"></div>
+  <div class="hero__blob hero__blob--2"></div>
+  <div class="hero__inner">
+    <div class="hero__copy reveal">
+      <p class="eyebrow">Reno &amp; Sparks · Delivery only</p>
+      <h1>All flavor.<br /><span class="pink">No guilt.</span></h1>
+      <p class="script">Healthy snacks ♥ happier you</p>
+      <p class="lead">High-protein shakes, mega energy teas, protein coffee, donuts, bowls &amp; immunity shots — made fresh and delivered straight to your door.</p>
+      <div class="hero__cta">
+        <a href="#menu" class="btn btn--pink">Order Now</a>
+        <a href="#builder" class="btn btn--ghost">Build Your Drink ✨</a>
+      </div>
+      <ul class="hero__stats">
+        <li><b>25g</b><span>protein per shake</span></li>
+        <li><b>200mg</b><span>caffeine in loaded teas</span></li>
+        <li><b>11g</b><span>protein per donut</span></li>
+      </ul>
+    </div>
+
+    <div class="hero__art reveal">
+      <div class="badge-wrap">
+        <img src="assets/img/logo.webp" alt="The Protein Hub Fuel & Treats logo" class="hero__logo" width="600" height="600" />
+        <svg class="badge-ring" viewBox="0 0 300 300" aria-hidden="true">
+          <defs><path id="circ" d="M150,150 m-132,0 a132,132 0 1,1 264,0 a132,132 0 1,1 -264,0"/></defs>
+          <text><textPath href="#circ">PROTEIN SHAKES ♥ ENERGY TEAS ♥ PROTEIN COFFEE ♥ PROTEIN TREATS ♥ </textPath></text>
+        </svg>
+      </div>
+      <figure class="float float--a"><img src="assets/img/x-grinch.webp" alt="The Grinch energy tea" /><figcaption>The Grinch · $12</figcaption></figure>
+      <figure class="float float--b"><img src="assets/img/x-eggnog.webp" alt="Eggnog protein shake" /><figcaption>Eggnog · $10</figcaption></figure>
+      <figure class="float float--c"><img src="assets/img/m-bowl.webp" alt="Mixed berry protein bowl" /><figcaption>Berry Bowl · 18g</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Protein Shakes</span><i>♥</i><span>Mega Energy Teas</span><i>♥</i><span>Protein Coffee</span><i>♥</i><span>Protein Donuts</span><i>♥</i><span>Protein Bowls</span><i>♥</i><span>Immunity Shots</span><i>♥</i><span>Keto Cake Pops</span><i>♥</i><span>Mini Churros</span><i>♥</i>
+      <span>Protein Shakes</span><i>♥</i><span>Mega Energy Teas</span><i>♥</i><span>Protein Coffee</span><i>♥</i><span>Protein Donuts</span><i>♥</i><span>Protein Bowls</span><i>♥</i><span>Immunity Shots</span><i>♥</i><span>Keto Cake Pops</span><i>♥</i><span>Mini Churros</span><i>♥</i>
+    </div>
+  </div>
+</section>
+
+<!-- ===== DECEMBER SPECIALS ===== -->
+<section class="xmas" id="specials">
+  <div class="snow" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="script script--light">Christmas came early</p>
+      <h2>December Specials</h2>
+      <p class="sec-sub">Limited-time holiday flavors — ready to order now. <b id="xmasCount"></b></p>
+    </div>
+    <div class="xmas__grid" id="xmasGrid"></div>
+    <div class="xmas__promo reveal">
+      <span>🎁</span>
+      <p><b>Share your order &amp; tag us @theproteinhub96</b> — get <b>$2 off</b> your next order!</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MENU ===== -->
+<section class="menu" id="menu">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="script">Fuel your body</p>
+      <h2>The Full Menu</h2>
+      <p class="sec-sub">Tap <b>Add</b> on anything you're craving, then send your order in seconds.</p>
+    </div>
+    <div class="tabs" id="menuTabs" role="tablist"></div>
+    <div class="menu__grid" id="menuGrid"></div>
+    <p class="menu__note">Items marked <span class="tag tag--ask">Ask</span> are priced when we confirm your order. Menu &amp; prices may change.</p>
+  </div>
+</section>
+
+<!-- ===== BUILDER ===== -->
+<section class="builder" id="builder">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="script">Make it yours</p>
+      <h2>Build Your Own</h2>
+      <p class="sec-sub">Mix your flavor, stack your toppings, name your creation — and send it straight to us.</p>
+    </div>
+
+    <div class="builder__types" id="builderTypes">
+      <button data-type="shake" class="active">🥤 Shake</button>
+      <button data-type="tea">⚡ Energy Tea</button>
+      <button data-type="coffee">☕ Protein Coffee</button>
+      <button data-type="bowl">🍓 Protein Bowl</button>
+    </div>
+
+    <div class="builder__stage">
+      <div class="builder__preview">
+        <div class="preview-card">
+          <div class="preview-glow" id="previewGlow"></div>
+          <svg id="drinkSvg" viewBox="0 0 240 300" role="img" aria-label="Your drink preview"></svg>
+          <div class="preview-label">
+            <input id="creationName" maxlength="32" placeholder="Name your creation…" />
+            <p id="previewSummary">Pick a flavor to start</p>
+          </div>
+        </div>
+      </div>
+      <div class="builder__controls">
+        <div id="builderSteps"></div>
+        <label class="field">
+          <span>Special requests</span>
+          <textarea id="builderNotes" rows="2" placeholder="e.g. extra cold, half sweet, no whipped cream…"></textarea>
+        </label>
+        <label class="check">
+          <input type="checkbox" id="addShot" /> <span>Add an Immunity Shot <b>+$5.50</b></span>
+        </label>
+        <div class="builder__foot">
+          <div class="builder__price"><small>Your total</small><b id="builderPrice">$10</b></div>
+          <div class="qty" id="builderQty"><button data-d="-1" aria-label="Less">−</button><span>1</span><button data-d="1" aria-label="More">+</button></div>
+          <button class="btn btn--pink" id="builderAdd">Add to Order</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== REELS ===== -->
+<section class="reels" id="reels">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="script">Fresh every day</p>
+      <h2>From Our Kitchen</h2>
+      <p class="sec-sub">New items, behind-the-scenes &amp; what's blending today. Tap to watch with sound.</p>
+    </div>
+    <div class="reels__row">
+      <figure class="reel reveal"><video src="assets/video/mini-churros.mp4" poster="assets/video/mini-churros.jpg" muted loop playsinline preload="none"></video><figcaption><span class="tag tag--new">New</span>Mini Protein Churros</figcaption></figure>
+      <figure class="reel reveal"><video src="assets/video/keto-cake-pops.mp4" poster="assets/video/keto-cake-pops.jpg" muted loop playsinline preload="none"></video><figcaption><span class="tag tag--new">New</span>Keto Protein Cake Pops</figcaption></figure>
+      <figure class="reel reveal"><video src="assets/video/arroz-con-leche.mp4" poster="assets/video/arroz-con-leche.jpg" muted loop playsinline preload="none"></video><figcaption><span class="tag tag--new">New</span>Arroz con Leche Shake</figcaption></figure>
+      <figure class="reel reveal"><video src="assets/video/berry-bowl.mp4" poster="assets/video/berry-bowl.jpg" muted loop playsinline preload="none"></video><figcaption>Mixed Berry Bowl</figcaption></figure>
+      <figure class="reel reveal"><video src="assets/video/hot-tea-donuts.mp4" poster="assets/video/hot-tea-donuts.jpg" muted loop playsinline preload="none"></video><figcaption>Hot Tea + Mini Donuts</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WELLNESS ===== -->
+<section class="wellness" id="wellness">
+  <div class="wrap wellness__grid">
+    <div class="wellness__img reveal"><img src="assets/img/immunity-shot-pink.webp" alt="Immunity Shot bottles" loading="lazy" /></div>
+    <div class="wellness__copy reveal">
+      <p class="script">Cold season is here</p>
+      <h2>Immunity Shot</h2>
+      <p class="lead">Small shot, <b>BIG</b> start to your day. Perfect before work, school, or the gym — add one to any shake, coffee, bowl or tea order.</p>
+      <ul class="chips"><li>✓ Vitamin C</li><li>✓ Vitamin D</li><li>✓ Echinacea</li><li>✓ Zinc</li></ul>
+      <div class="packs">
+        <button class="pack" data-add="immunity-shot" data-opt="0"><b>$5.50</b><span>1 Shot</span></button>
+        <button class="pack" data-add="immunity-shot" data-opt="1"><b>$16.50</b><span>3-Pack</span></button>
+        <button class="pack pack--hot" data-add="immunity-shot" data-opt="2"><b>$38.50</b><span>7-Day Pack</span></button>
+      </div>
+      <div class="detox">
+        <span>💧</span>
+        <div><b>Detox Water — 52 oz &amp; 1 Gallon</b><p>Detoxifies · boosts metabolism · reduces bloating. Reserve yours — price by DM.</p></div>
+        <button class="btn btn--small" data-add="detox-water" data-opt="0">Reserve</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== HOW IT WORKS ===== -->
+<section class="how" id="how">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="script">Easy as 1-2-3</p>
+      <h2>How to Order</h2>
+    </div>
+    <ol class="steps">
+      <li class="reveal"><span>1</span><h3>Pick your favorites</h3><p>Add from the menu or build your own drink or bowl.</p></li>
+      <li class="reveal"><span>2</span><h3>Send your order</h3><p>Add your delivery address &amp; send it by text or Instagram DM in one tap.</p></li>
+      <li class="reveal"><span>3</span><h3>Pay &amp; we deliver</h3><p>Pay with Cash, Zelle, Venmo or Apple Pay to confirm — and we bring it to you!</p></li>
+    </ol>
+    <div class="info-cards">
+      <div class="info reveal">
+        <h3>🕐 Delivery Hours</h3>
+        <ul class="hours" id="hoursList"></ul>
+      </div>
+      <div class="info reveal">
+        <h3>📍 Delivery Area</h3>
+        <p>Delivery only — anywhere in <b>Reno &amp; Sparks, NV</b>.</p>
+        <h3>💵 We Accept</h3>
+        <ul class="pay"><li>Cash</li><li>Zelle</li><li>Venmo</li><li>Apple Pay</li></ul>
+      </div>
+      <div class="info info--pink reveal">
+        <h3>📣 Get $2 Off</h3>
+        <p>Share your order on Instagram or TikTok &amp; tag <b>@theproteinhub96</b> — get <b>$2 off</b> your next order!</p>
+        <a class="btn btn--white" href="https://www.instagram.com/theproteinhub96/" target="_blank" rel="noopener">Follow on Instagram</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section class="gallery">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="script">Looking good, tasting better</p>
+      <h2>The Hub Feed</h2>
+    </div>
+    <div class="masonry" id="gallery">
+      <img src="assets/img/strawberry-cheesecake.webp" alt="Strawberry cheesecake protein shake" loading="lazy" />
+      <img src="assets/img/dragonfruit-tea.webp" alt="Coconut & dragon fruit mega energy tea" loading="lazy" />
+      <img src="assets/img/berry-bowl.webp" alt="Mixed berry protein bowl" loading="lazy" />
+      <img src="assets/img/december-specials.webp" alt="December specials menu" loading="lazy" />
+      <img src="assets/img/x-cookies.webp" alt="Cookies and cream protein shake" loading="lazy" />
+      <img src="assets/img/watermelon-tea.webp" alt="Watermelon mega tea" loading="lazy" />
+      <img src="assets/img/mini-donuts.webp" alt="Mini protein donuts" loading="lazy" />
+      <img src="assets/img/fall-lineup.webp" alt="Fall drink lineup" loading="lazy" />
+      <img src="assets/img/mango-shake.webp" alt="Mango strawberry protein shake" loading="lazy" />
+      <img src="assets/img/full-menu.webp" alt="The Protein Hub full menu" loading="lazy" />
+      <img src="assets/img/immunity-shot.webp" alt="Immunity shot pricing" loading="lazy" />
+    </div>
+    <div class="socials reveal">
+      <a href="https://www.instagram.com/theproteinhub96/" target="_blank" rel="noopener" class="social social--ig">
+        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>
+        <span>@theproteinhub96</span>
+      </a>
+      <a href="https://www.tiktok.com/@nutritionhub7" target="_blank" rel="noopener" class="social social--tt">
+        <svg viewBox="0 0 24 24"><path d="M14 3v11.5a3.5 3.5 0 1 1-3-3.46V8.02A6.5 6.5 0 1 0 17 14.5V8.6a7 7 0 0 0 4 1.3V6.9A4 4 0 0 1 17 3h-3z" fill="currentColor"/></svg>
+        <span>@nutritionhub7</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="contact" id="contact">
+  <div class="wrap contact__grid">
+    <div class="contact__copy reveal">
+      <p class="script">Questions? Cravings?</p>
+      <h2>Talk to Us</h2>
+      <p class="lead">Catering a team breakfast, asking about macros, allergies or a custom order? Send us a message and we'll get right back to you.</p>
+      <a class="contact__line" href="tel:+17752199582"><span>📞</span><div><small>Call or text</small><b>775-219-9582</b></div></a>
+      <a class="contact__line" href="https://ig.me/m/theproteinhub96" target="_blank" rel="noopener"><span>📩</span><div><small>DM us on Instagram</small><b>@theproteinhub96</b></div></a>
+      <div class="contact__line"><span>🚚</span><div><small>Delivery only</small><b>Reno &amp; Sparks, NV</b></div></div>
+    </div>
+    <form class="form reveal" id="contactForm" novalidate>
+      <div class="form__row">
+        <label class="field"><span>Name *</span><input name="name" required autocomplete="name" /></label>
+        <label class="field"><span>Phone *</span><input name="phone" type="tel" required autocomplete="tel" /></label>
+      </div>
+      <label class="field"><span>Email</span><input name="email" type="email" autocomplete="email" /></label>
+      <label class="field"><span>What's this about?</span>
+        <select name="topic">
+          <option>General question</option>
+          <option>Nutrition / macros / allergies</option>
+          <option>Large or catering order</option>
+          <option>Detox water reservation</option>
+          <option>Feedback</option>
+        </select>
+      </label>
+      <label class="field"><span>Message *</span><textarea name="message" rows="4" required></textarea></label>
+      <button class="btn btn--pink btn--full" type="submit">Send Message ♥</button>
+      <p class="form__msg" id="contactMsg" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div>
+      <a href="#top" class="brand brand--light">
+        <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#mark"/></svg>
+        <span class="brand__text"><em>The</em> Protein Hub<small>Fuel &amp; Treats</small></span>
+      </a>
+      <p class="footer__tag">All flavor, no guilt. High-protein shakes, energy drinks, protein coffees &amp; more — delivered.</p>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <a href="#specials">December Specials</a><a href="#menu">Menu</a><a href="#builder">Build Your Own</a><a href="#contact">Contact</a>
+    </div>
+    <div>
+      <h4>Order</h4>
+      <a href="tel:+17752199582">775-219-9582</a><a href="https://ig.me/m/theproteinhub96" target="_blank" rel="noopener">Instagram DM</a><a href="https://www.tiktok.com/@nutritionhub7" target="_blank" rel="noopener">TikTok</a>
+      <p>Cash · Zelle · Venmo · Apple Pay</p>
+    </div>
+  </div>
+  <p class="footer__copy">© <span id="year"></span> The Protein Hub · Reno &amp; Sparks, NV · Website by <a href="https://www.nexoradigital.live" target="_blank" rel="noopener">Nexora Digital</a></p>
+</footer>
+
+<!-- ===== FLOATING ORDER BUTTON (mobile) ===== -->
+<button class="fab" id="fab" aria-label="View order">🛒 <span>View Order</span> <em id="fabCount">0</em></button>
+
+<!-- ===== CART DRAWER ===== -->
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-label="Your order">
+  <div class="drawer__head">
+    <h3>Your Order</h3>
+    <button class="x" id="cartClose" aria-label="Close">×</button>
+  </div>
+  <div class="drawer__body">
+    <div id="cartItems"></div>
+    <div class="cart-empty" id="cartEmpty">
+      <p class="script">Your cup is empty!</p>
+      <p>Add something delicious from the menu or build your own.</p>
+      <a href="#menu" class="btn btn--pink btn--small" data-close>Browse Menu</a>
+    </div>
+
+    <form class="checkout" id="checkout" novalidate>
+      <h4>Delivery details</h4>
+      <div class="form__row">
+        <label class="field"><span>Name *</span><input name="name" required autocomplete="name" /></label>
+        <label class="field"><span>Phone *</span><input name="phone" type="tel" required autocomplete="tel" /></label>
+      </div>
+      <label class="field"><span>Delivery address (Reno/Sparks) *</span><input name="address" required autocomplete="street-address" /></label>
+      <div class="form__row">
+        <label class="field"><span>When?</span>
+          <select name="when" id="whenSelect"></select>
+        </label>
+        <label class="field"><span>Payment</span>
+          <select name="payment"><option>Cash</option><option>Zelle</option><option>Venmo</option><option>Apple Pay</option></select>
+        </label>
+      </div>
+      <label class="field"><span>Notes</span><input name="notes" placeholder="Gate code, allergies, etc." /></label>
+    </form>
+  </div>
+  <div class="drawer__foot" id="drawerFoot">
+    <div class="total"><span>Subtotal</span><b id="cartTotal">$0.00</b></div>
+    <p class="total__note" id="totalNote"></p>
+    <div class="send">
+      <button class="btn btn--pink btn--full" id="sendText">📱 Send Order by Text</button>
+      <button class="btn btn--ig btn--full" id="sendIG">📩 Send via Instagram DM</button>
+    </div>
+    <p class="send__hint">We'll reply to confirm your total &amp; delivery time. Pay to confirm — then we deliver!</p>
+  </div>
+</aside>
+
+<!-- ===== MODAL: ORDER SENT ===== -->
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="modal__card">
+    <div class="modal__icon">💖</div>
+    <h3 id="modalTitle">Order ready to send!</h3>
+    <p id="modalText"></p>
+    <pre id="modalOrder"></pre>
+    <div class="modal__actions">
+      <button class="btn btn--ghost" id="modalCopy">Copy order</button>
+      <button class="btn btn--pink" id="modalClose">Done</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<div class="lightbox" id="lightbox"><img alt="" /></div>
+
+<!-- Brand mark (inline symbol) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 64 64">
+    <circle cx="32" cy="32" r="30" fill="#FFF3F7" stroke="#141414" stroke-width="2.5"/>
+    <circle cx="32" cy="32" r="26" fill="none" stroke="#E8337A" stroke-width="1"/>
+    <path d="M22 22h20l-2.6 26a3 3 0 0 1-3 2.7h-8.8a3 3 0 0 1-3-2.7z" fill="#F7B9CF" stroke="#141414" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M20 22a12 9 0 0 1 24 0z" fill="#fff" stroke="#141414" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M36 13l4-7" stroke="#E8337A" stroke-width="3" stroke-linecap="round"/>
+    <path d="M32 41.5s-5-3.1-5-6.3a2.7 2.7 0 0 1 5-1.4 2.7 2.7 0 0 1 5 1.4c0 3.2-5 6.3-5 6.3z" fill="#E8337A"/>
+  </symbol>
+</svg>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/menu.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
